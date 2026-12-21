@@ -7,6 +7,8 @@ Build aircraft and physical contraptions with Create. This unofficial **Forge 1.
 ## Install
 Use Java 17, Forge 47.4.x and Minecraft 1.20.1. Install Create 6.0.8 with Flywheel 1.0.5, Veil 1.0.0.296 and [Sable 2.0.5 for Forge](https://github.com/kokkas56/Sable-1.20.1-Forge/releases/latest). Install the bundled JAR once on both clients and server. Avoid installing separate copies of the three included modules.
 
+The full Create 6.0.8 JAR for Forge 1.20.1 already bundles Flywheel 1.0.5. Do not add a second copy of Flywheel.
+
 ## Source and build
 The release uses the NotAsher999 backport. Source uses the upstream public dependency repositories instead of the local offline cache. See [the port build instructions](UPSTREAM.md) for `build.cmd release -SableJar` and the required inputs.
 
